@@ -1,0 +1,15 @@
+.dabbacss{
+      margin-top: 15px;
+    background-color: rgb(238, 211, 178);
+       color: #930d0d;
+       border: 2px solid  rgb(15, 67, 27);
+}
+.datecss{
+      margin-top: 15px;
+      background-color: rgb(238, 211, 178);
+      color: rgb(15, 67, 27);
+      border: 2px solid  rgb(15, 67, 27);
+}
+ input::placeholder {
+    color: rgb(15, 67, 27);
+  }

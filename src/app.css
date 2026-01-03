@@ -1,0 +1,33 @@
+h1 { font-weight: 700;
+font-size: 80px;
+margin: 5px;
+margin-bottom: 50px;
+}
+
+input {
+    width: 100%;
+   
+}
+
+ .bigcontainer{
+    background-color: rgb(34, 147, 157);
+    border-radius: 5px;
+ }
+.item-container{
+   
+    color: rgb(15, 67, 27);
+    text-align: left;
+    font-weight: bold;
+}
+.shetty-row{
+ 
+    margin: 20px 10px  ;
+}
+.shetty-button{
+    margin-top: 10px;
+    min-width: 155%;
+}
+.h1css{
+     color: rgb(15, 67, 27);
+     
+}
